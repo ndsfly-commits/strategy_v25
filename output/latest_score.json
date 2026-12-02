@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-01 11:36:07",
-  "date": "2026-12-01",
+  "timestamp": "2026-12-02 18:06:01",
+  "date": "2026-12-02",
   "top_score": 4,
   "top_max": 21,
   "top_zone": "🟢 健康多頭",
   "bottom_score": 0,
   "bottom_max": 14,
-  "middle_triggered": true,
-  "middle_strength": "light",
-  "action": "🔄 中度訊號（light）：30% QQQ ↔ QQQI 轉換",
+  "middle_triggered": false,
+  "middle_strength": "none",
+  "action": "🟢 100% QQQ + 允許 TQQQ Runner",
   "top_indicators": [
     {
       "key": "cape_30",
@@ -35,7 +35,7 @@
     {
       "key": "fg_75",
       "name": "F&G 10MA ≥ 75",
-      "value": 21.849694128719527,
+      "value": 24.405784354283448,
       "threshold": "≥ 75",
       "triggered": false,
       "points": 0,
@@ -46,7 +46,7 @@
     {
       "key": "fg_85",
       "name": "F&G 10MA ≥ 85",
-      "value": 21.849694128719527,
+      "value": 24.405784354283448,
       "threshold": "≥ 85",
       "triggered": false,
       "points": 0,
@@ -57,7 +57,7 @@
     {
       "key": "vix_21ma_low",
       "name": "VIX 21MA < 13",
-      "value": 23.6976189386277,
+      "value": 23.5280951545352,
       "threshold": "< 13",
       "triggered": false,
       "points": 0,
@@ -68,7 +68,7 @@
     {
       "key": "rsp_spy_breadth",
       "name": "RSP/SPY 6M 跌幅",
-      "value": 7.4156775237493715,
+      "value": 6.787265513310792,
       "threshold": "< -5%",
       "triggered": false,
       "points": 0,
@@ -79,7 +79,7 @@
     {
       "key": "rsi_75",
       "name": "QQQ 週 RSI > 75",
-      "value": 44.77151834178586,
+      "value": 46.56424803668536,
       "threshold": "> 75",
       "triggered": false,
       "points": 0,
@@ -90,7 +90,7 @@
     {
       "key": "rsi_80",
       "name": "QQQ 週 RSI > 80",
-      "value": 44.77151834178586,
+      "value": 46.56424803668536,
       "threshold": "> 80",
       "triggered": false,
       "points": 0,
@@ -101,13 +101,13 @@
     {
       "key": "breadth_200d",
       "name": "SPX %>200d <60% 且距高點<3%",
-      "value": "60.6% (303/500)",
+      "value": "63.8% (319/500)",
       "threshold": "< 60% 且 距高點 < 3%",
       "triggered": false,
       "points": 0,
       "source": "yfinance 計算（500 檔成分股）",
       "confidence": "high",
-      "note": "距高點: -5.9%"
+      "note": "距高點: -5.0%"
     },
     {
       "key": "distribution_days",
@@ -167,7 +167,7 @@
     {
       "key": "hy_oas_low",
       "name": "HY OAS < 3.25%",
-      "value": 3.68,
+      "value": 3.51,
       "threshold": "< 3.25%",
       "triggered": false,
       "points": 0,
@@ -178,7 +178,7 @@
     {
       "key": "vvix_divergence",
       "name": "VVIX 21MA > 110 且 VIX < 15",
-      "value": "VVIX 21MA=111.0, VIX=20.4",
+      "value": "VVIX 21MA=109.1, VIX=18.4",
       "threshold": "VVIX>110 且 VIX<15",
       "triggered": false,
       "points": 0,
@@ -200,7 +200,7 @@
     {
       "key": "hy_oas_expansion",
       "name": "🆕 HY OAS 擴大 ≥ 75 bps（從 12m 低）",
-      "value": "108 bps",
+      "value": "91 bps",
       "threshold": "≥ 75 bps",
       "triggered": true,
       "points": 1,
@@ -222,7 +222,7 @@
     {
       "key": "buffett_200",
       "name": "🆕 Buffett 指標 > 200%",
-      "value": 221.95673456506785,
+      "value": 223.76199332391562,
       "threshold": "> 200%",
       "triggered": true,
       "points": 1,
@@ -235,7 +235,7 @@
     {
       "key": "vix_40",
       "name": "VIX ≥ 40",
-      "value": 20.420000076293945,
+      "value": 18.43000030517578,
       "threshold": "≥ 40",
       "triggered": false,
       "points": 0,
@@ -246,7 +246,7 @@
     {
       "key": "vix_50",
       "name": "VIX ≥ 50",
-      "value": 20.420000076293945,
+      "value": 18.43000030517578,
       "threshold": "≥ 50",
       "triggered": false,
       "points": 0,
@@ -257,7 +257,7 @@
     {
       "key": "fg_25",
       "name": "F&G ≤ 25",
-      "value": 28.8285714285714,
+      "value": 32.7428571428571,
       "threshold": "≤ 25",
       "triggered": false,
       "points": 0,
@@ -268,7 +268,7 @@
     {
       "key": "fg_15",
       "name": "F&G ≤ 15",
-      "value": 28.8285714285714,
+      "value": 32.7428571428571,
       "threshold": "≤ 15",
       "triggered": false,
       "points": 0,
@@ -279,7 +279,7 @@
     {
       "key": "dd_15",
       "name": "QQQ 回撤 ≤ -15%",
-      "value": -13.362550656747013,
+      "value": -12.090273800124358,
       "threshold": "≤ -15%",
       "triggered": false,
       "points": 0,
@@ -290,7 +290,7 @@
     {
       "key": "dd_20",
       "name": "QQQ 回撤 ≤ -20%",
-      "value": -13.362550656747013,
+      "value": -12.090273800124358,
       "threshold": "≤ -20%",
       "triggered": false,
       "points": 0,
@@ -301,7 +301,7 @@
     {
       "key": "dd_30",
       "name": "QQQ 回撤 ≤ -30%",
-      "value": -13.362550656747013,
+      "value": -12.090273800124358,
       "threshold": "≤ -30%",
       "triggered": false,
       "points": 0,
@@ -312,7 +312,7 @@
     {
       "key": "rsi_low",
       "name": "QQQ 週 RSI < 35",
-      "value": 44.77151834178586,
+      "value": 46.56424803668536,
       "threshold": "< 35",
       "triggered": false,
       "points": 0,
@@ -323,7 +323,7 @@
     {
       "key": "breadth_capitulation",
       "name": "SPX % > 200d < 20%",
-      "value": "60.6% (303/500)",
+      "value": "63.8% (319/500)",
       "threshold": "< 20%",
       "triggered": false,
       "points": 0,
@@ -345,7 +345,7 @@
     {
       "key": "oas_stress",
       "name": "HY OAS > 6%",
-      "value": 3.68,
+      "value": 3.51,
       "threshold": "> 6%",
       "triggered": false,
       "points": 0,
@@ -356,7 +356,7 @@
     {
       "key": "oas_recession",
       "name": "HY OAS > 8%",
-      "value": 3.68,
+      "value": 3.51,
       "threshold": "> 8%",
       "triggered": false,
       "points": 0,
@@ -380,30 +380,30 @@
     "margin_debt_yoy_pct": 22.36,
     "margin_debt_latest_month": "Oct-26",
     "margin_debt_latest_value_b": 1448.36,
-    "spx_pct_above_200d": 60.6,
-    "spx_breadth_above_count": 303,
+    "spx_pct_above_200d": 63.8,
+    "spx_breadth_above_count": 319,
     "spx_breadth_total": 500,
-    "vix_today": 20.420000076293945,
-    "vix_21ma": 23.6976189386277,
-    "vvix_today": 100.91000366210938,
-    "vvix_21ma": 110.95142909458706,
-    "qqq_close": 658.1500244140625,
-    "qqq_drawdown_pct": -13.362550656747013,
-    "qqq_weekly_rsi": 44.77151834178586,
+    "vix_today": 18.43000030517578,
+    "vix_21ma": 23.5280951545352,
+    "vvix_today": 88.70999908447266,
+    "vvix_21ma": 109.12952423095703,
+    "qqq_close": 667.8150024414062,
+    "qqq_drawdown_pct": -12.090273800124358,
+    "qqq_weekly_rsi": 46.56424803668536,
     "distribution_days_4w": 7,
     "ftd_in_10d": false,
     "spx_within_3pct_of_high": false,
-    "spx_distance_to_high_pct": -5.9261500409217325,
-    "rsp_spy_6m_pct": 7.4156775237493715,
+    "spx_distance_to_high_pct": -4.9904380164816615,
+    "rsp_spy_6m_pct": 6.787265513310792,
     "xly_xlp_below_50d": false,
     "smh_spy_below_50d_3d": true,
-    "hy_oas_current": 3.68,
+    "hy_oas_current": 3.51,
     "hy_oas_12m_min": 2.6,
-    "hy_oas_expansion_bps": 108.0,
+    "hy_oas_expansion_bps": 90.99999999999997,
     "yield_curve_today": 0.19,
     "yield_curve_3m_inverted": false,
-    "buffett": 221.95673456506785,
-    "fg_today": 28.8285714285714,
-    "fg_10ma": 21.849694128719527
+    "buffett": 223.76199332391562,
+    "fg_today": 32.7428571428571,
+    "fg_10ma": 24.405784354283448
   }
 }
