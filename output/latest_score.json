@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-06 03:45:05",
-  "date": "2026-12-06",
+  "timestamp": "2026-12-07 04:05:58",
+  "date": "2026-12-07",
   "top_score": 5,
   "top_max": 21,
   "top_zone": "🟡 高檔警戒",
@@ -79,7 +79,7 @@
     {
       "key": "rsi_75",
       "name": "QQQ 週 RSI > 75",
-      "value": 44.04508153822951,
+      "value": 44.02722005831632,
       "threshold": "> 75",
       "triggered": false,
       "points": 0,
@@ -90,7 +90,7 @@
     {
       "key": "rsi_80",
       "name": "QQQ 週 RSI > 80",
-      "value": 44.04508153822951,
+      "value": 44.02722005831632,
       "threshold": "> 80",
       "triggered": false,
       "points": 0,
@@ -312,7 +312,7 @@
     {
       "key": "rsi_low",
       "name": "QQQ 週 RSI < 35",
-      "value": 44.04508153822951,
+      "value": 44.02722005831632,
       "threshold": "< 35",
       "triggered": false,
       "points": 0,
@@ -389,7 +389,7 @@
     "vvix_21ma": 108.65571448916481,
     "qqq_close": 654.4099731445312,
     "qqq_drawdown_pct": -13.854882937207929,
-    "qqq_weekly_rsi": 44.04508153822951,
+    "qqq_weekly_rsi": 44.02722005831632,
     "distribution_days_4w": 7,
     "ftd_in_10d": false,
     "spx_within_3pct_of_high": false,
