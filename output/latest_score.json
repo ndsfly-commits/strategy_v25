@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-13 09:59:27",
-  "date": "2026-12-13",
+  "timestamp": "2026-12-14 10:33:42",
+  "date": "2026-12-14",
   "top_score": 5,
   "top_max": 21,
   "top_zone": "🟡 高檔警戒",
@@ -35,7 +35,7 @@
     {
       "key": "fg_75",
       "name": "F&G 10MA ≥ 75",
-      "value": 31.314285714285734,
+      "value": 30.514285714285734,
       "threshold": "≥ 75",
       "triggered": false,
       "points": 0,
@@ -46,7 +46,7 @@
     {
       "key": "fg_85",
       "name": "F&G 10MA ≥ 85",
-      "value": 31.314285714285734,
+      "value": 30.514285714285734,
       "threshold": "≥ 85",
       "triggered": false,
       "points": 0,
@@ -57,7 +57,7 @@
     {
       "key": "vix_21ma_low",
       "name": "VIX 21MA < 13",
-      "value": 23.974761690412247,
+      "value": 24.16238076346261,
       "threshold": "< 13",
       "triggered": false,
       "points": 0,
@@ -79,7 +79,7 @@
     {
       "key": "rsi_75",
       "name": "QQQ 週 RSI > 75",
-      "value": 41.834752696769385,
+      "value": 41.85239931501013,
       "threshold": "> 75",
       "triggered": false,
       "points": 0,
@@ -90,7 +90,7 @@
     {
       "key": "rsi_80",
       "name": "QQQ 週 RSI > 80",
-      "value": 41.834752696769385,
+      "value": 41.85239931501013,
       "threshold": "> 80",
       "triggered": false,
       "points": 0,
@@ -235,7 +235,7 @@
     {
       "key": "vix_40",
       "name": "VIX ≥ 40",
-      "value": 23.25,
+      "value": 23.239999771118164,
       "threshold": "≥ 40",
       "triggered": false,
       "points": 0,
@@ -246,7 +246,7 @@
     {
       "key": "vix_50",
       "name": "VIX ≥ 50",
-      "value": 23.25,
+      "value": 23.239999771118164,
       "threshold": "≥ 50",
       "triggered": false,
       "points": 0,
@@ -312,7 +312,7 @@
     {
       "key": "rsi_low",
       "name": "QQQ 週 RSI < 35",
-      "value": 41.834752696769385,
+      "value": 41.85239931501013,
       "threshold": "< 35",
       "triggered": false,
       "points": 0,
@@ -383,13 +383,13 @@
     "spx_pct_above_200d": 51.0,
     "spx_breadth_above_count": 255,
     "spx_breadth_total": 500,
-    "vix_today": 23.25,
-    "vix_21ma": 23.974761690412247,
+    "vix_today": 23.239999771118164,
+    "vix_21ma": 24.16238076346261,
     "vvix_today": 106.25,
     "vvix_21ma": 107.94095211937314,
     "qqq_close": 640.5700073242188,
     "qqq_drawdown_pct": -15.67674617991946,
-    "qqq_weekly_rsi": 41.834752696769385,
+    "qqq_weekly_rsi": 41.85239931501013,
     "distribution_days_4w": 8,
     "ftd_in_10d": false,
     "spx_within_3pct_of_high": false,
@@ -404,6 +404,6 @@
     "yield_curve_3m_inverted": false,
     "buffett": 213.76561874030116,
     "fg_today": 24.4571428571429,
-    "fg_10ma": 31.314285714285734
+    "fg_10ma": 30.514285714285734
   }
 }
