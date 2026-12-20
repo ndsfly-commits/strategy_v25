@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-19 01:57:07",
-  "date": "2026-12-19",
+  "timestamp": "2026-12-20 01:47:52",
+  "date": "2026-12-20",
   "top_score": 4,
   "top_max": 21,
   "top_zone": "🟢 健康多頭",
@@ -68,7 +68,7 @@
     {
       "key": "rsp_spy_breadth",
       "name": "RSP/SPY 6M 跌幅",
-      "value": 4.972870321856592,
+      "value": 3.820172658269276,
       "threshold": "< -5%",
       "triggered": false,
       "points": 0,
@@ -79,7 +79,7 @@
     {
       "key": "rsi_75",
       "name": "QQQ 週 RSI > 75",
-      "value": 47.3274620496734,
+      "value": 49.201808128607645,
       "threshold": "> 75",
       "triggered": false,
       "points": 0,
@@ -90,7 +90,7 @@
     {
       "key": "rsi_80",
       "name": "QQQ 週 RSI > 80",
-      "value": 47.3274620496734,
+      "value": 49.201808128607645,
       "threshold": "> 80",
       "triggered": false,
       "points": 0,
@@ -101,13 +101,13 @@
     {
       "key": "breadth_200d",
       "name": "SPX %>200d <60% 且距高點<3%",
-      "value": "50.2% (251/500)",
+      "value": "53.2% (266/500)",
       "threshold": "< 60% 且 距高點 < 3%",
       "triggered": false,
       "points": 0,
       "source": "yfinance 計算（500 檔成分股）",
       "confidence": "high",
-      "note": "距高點: +nan%"
+      "note": "距高點: -6.6%"
     },
     {
       "key": "distribution_days",
@@ -222,7 +222,7 @@
     {
       "key": "buffett_200",
       "name": "🆕 Buffett 指標 > 200%",
-      "value": 217.5672170742054,
+      "value": 220.6424719666079,
       "threshold": "> 200%",
       "triggered": true,
       "points": 1,
@@ -279,7 +279,7 @@
     {
       "key": "dd_15",
       "name": "QQQ 回撤 ≤ -15%",
-      "value": NaN,
+      "value": -10.762703264729375,
       "threshold": "≤ -15%",
       "triggered": false,
       "points": 0,
@@ -290,7 +290,7 @@
     {
       "key": "dd_20",
       "name": "QQQ 回撤 ≤ -20%",
-      "value": NaN,
+      "value": -10.762703264729375,
       "threshold": "≤ -20%",
       "triggered": false,
       "points": 0,
@@ -301,7 +301,7 @@
     {
       "key": "dd_30",
       "name": "QQQ 回撤 ≤ -30%",
-      "value": NaN,
+      "value": -10.762703264729375,
       "threshold": "≤ -30%",
       "triggered": false,
       "points": 0,
@@ -312,7 +312,7 @@
     {
       "key": "rsi_low",
       "name": "QQQ 週 RSI < 35",
-      "value": 47.3274620496734,
+      "value": 49.201808128607645,
       "threshold": "< 35",
       "triggered": false,
       "points": 0,
@@ -323,7 +323,7 @@
     {
       "key": "breadth_capitulation",
       "name": "SPX % > 200d < 20%",
-      "value": "50.2% (251/500)",
+      "value": "53.2% (266/500)",
       "threshold": "< 20%",
       "triggered": false,
       "points": 0,
@@ -380,21 +380,21 @@
     "margin_debt_yoy_pct": 12.06,
     "margin_debt_latest_month": "Nov-26",
     "margin_debt_latest_value_b": 1360.714,
-    "spx_pct_above_200d": 50.2,
-    "spx_breadth_above_count": 251,
+    "spx_pct_above_200d": 53.2,
+    "spx_breadth_above_count": 266,
     "spx_breadth_total": 500,
     "vix_today": 17.389999389648438,
     "vix_21ma": 23.540476026989165,
     "vvix_today": 87.58000183105469,
     "vvix_21ma": 105.04809461321149,
-    "qqq_close": NaN,
-    "qqq_drawdown_pct": NaN,
-    "qqq_weekly_rsi": 47.3274620496734,
+    "qqq_close": 677.9000244140625,
+    "qqq_drawdown_pct": -10.762703264729375,
+    "qqq_weekly_rsi": 49.201808128607645,
     "distribution_days_4w": 5,
     "ftd_in_10d": true,
     "spx_within_3pct_of_high": false,
-    "spx_distance_to_high_pct": NaN,
-    "rsp_spy_6m_pct": 4.972870321856592,
+    "spx_distance_to_high_pct": -6.635948404538141,
+    "rsp_spy_6m_pct": 3.820172658269276,
     "xly_xlp_below_50d": false,
     "smh_spy_below_50d_3d": true,
     "hy_oas_current": 3.71,
@@ -402,7 +402,7 @@
     "hy_oas_expansion_bps": 110.99999999999999,
     "yield_curve_today": 0.17,
     "yield_curve_3m_inverted": false,
-    "buffett": 217.5672170742054,
+    "buffett": 220.6424719666079,
     "fg_today": 40.4285714285714,
     "fg_10ma": 30.574285714285708
   }
