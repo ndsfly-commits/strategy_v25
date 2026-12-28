@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-27 02:21:16",
-  "date": "2026-12-27",
+  "timestamp": "2026-12-28 02:43:32",
+  "date": "2026-12-28",
   "top_score": 3,
   "top_max": 21,
   "top_zone": "🟢 健康多頭",
@@ -79,7 +79,7 @@
     {
       "key": "rsi_75",
       "name": "QQQ 週 RSI > 75",
-      "value": 49.73164341096724,
+      "value": 49.72263401987707,
       "threshold": "> 75",
       "triggered": false,
       "points": 0,
@@ -90,7 +90,7 @@
     {
       "key": "rsi_80",
       "name": "QQQ 週 RSI > 80",
-      "value": 49.73164341096724,
+      "value": 49.72263401987707,
       "threshold": "> 80",
       "triggered": false,
       "points": 0,
@@ -312,7 +312,7 @@
     {
       "key": "rsi_low",
       "name": "QQQ 週 RSI < 35",
-      "value": 49.73164341096724,
+      "value": 49.72263401987707,
       "threshold": "< 35",
       "triggered": false,
       "points": 0,
@@ -389,7 +389,7 @@
     "vvix_21ma": 97.37285650344123,
     "qqq_close": 680.8400268554688,
     "qqq_drawdown_pct": -10.375687686004536,
-    "qqq_weekly_rsi": 49.73164341096724,
+    "qqq_weekly_rsi": 49.72263401987707,
     "distribution_days_4w": 3,
     "ftd_in_10d": true,
     "spx_within_3pct_of_high": false,
